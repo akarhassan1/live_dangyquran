@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "channels": [
+    {
+      "id": "makkah",
+      "enabled": true,
+      "type": "video",
+      "format": "HLS",
+      "category": "tv",
+      "categoryLabel": "تەلەفزیۆن",
+      "name": "کەناڵی قورئانی پیرۆز",
+      "subtitle": "پەخشی ڕاستەوخۆ لە حەرەمی مەککە",
+      "streamUrl": "https://win.holol.com/live/quran/playlist.m3u8",
+      "logo": "/images/channels/makkah.png"
+    },
+    {
+      "id": "madinah",
+      "enabled": true,
+      "type": "video",
+      "format": "HLS",
+      "category": "tv",
+      "categoryLabel": "تەلەفزیۆن",
+      "name": "کەناڵی مەدینەی منەوەرە",
+      "subtitle": "پەخشی ڕاستەوخۆ لە مزگەوتی پێغەمبەر ﷺ",
+      "streamUrl": "https://win.holol.com/live/sunnah/playlist.m3u8",
+      "logo": "/images/channels/madinah.jpg"
+    },
+    {
+      "id": "amozgary_tv",
+      "enabled": true,
+      "type": "video",
+      "format": "HLS",
+      "category": "tv",
+      "categoryLabel": "تەلەفزیۆن",
+      "name": "کەناڵی ئامۆژگاری ",
+      "subtitle": "کەناڵی ئاسمانیی ئامۆژگاری",
+      "streamUrl": "https://app-live.org/live/3268334b/index.m3u8",
+      "logo": "/images/channels/amozgary_tv.jpg"
+    },
+    {
+      "id": "amozgary_academy",
+      "enabled": true,
+      "type": "video",
+      "format": "HLS",
+      "category": "tv",
+      "categoryLabel": "تەلەفزیۆن",
+      "name": "ئەکادیمیای ئامۆژگاری",
+      "subtitle": "کەناڵی ئەکادیمیای ئامۆژگاری",
+      "streamUrl": "https://app-live.org/live/a267c1b3/index.m3u8",
+      "logo": "/images/channels/amozgary_academy.jpg"
+    },
+    {
+      "id": "radio_sunnat",
+      "enabled": true,
+      "type": "audio",
+      "format": "MP3",
+      "category": "radio",
+      "categoryLabel": "ڕادیۆ",
+      "name": "ڕادیۆی سوننەت (106.9 FM)",
+      "subtitle": "دەنگی ڕادیۆی سوننەت لە سەرانسەری کوردستان",
+      "streamUrl": "https://a1.asurahosting.com:9380/radio.mp3",
+      "logo": "/images/channels/radio_sunnat.png"
+    },
+    {
+      "id": "radio_dangy_quran",
+      "enabled": true,
+      "type": "audio",
+      "format": "MP3",
+      "category": "radio",
+      "categoryLabel": "ڕادیۆ",
+      "name": "ڕادیۆی دەنگی قورئان",
+      "subtitle": "پەخشی بەردەوامی قورئانی پیرۆز",
+      "streamUrl": "https://a1.asurahosting.com/listen/quranradio/radio.mp3",
+      "logo": "/images/channels/radio_dangy_quran.png"
+    }
+  ]
+}
