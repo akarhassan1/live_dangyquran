@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "channels": [
     {
       "id": "makkah",
@@ -8,7 +8,7 @@
       "format": "HLS",
       "category": "tv",
       "categoryLabel": "تەلەفزیۆن",
-      "name": "کەناڵی قورئانی پیرۆز",
+      "name": "مەکەی پیرۆز (قناة القرآن الكريم)",
       "subtitle": "پەخشی ڕاستەوخۆ لە حەرەمی مەککە",
       "streamUrl": "https://win.holol.com/live/quran/playlist.m3u8",
       "logo": "/images/channels/makkah.png"
@@ -20,10 +20,46 @@
       "format": "HLS",
       "category": "tv",
       "categoryLabel": "تەلەفزیۆن",
-      "name": "کەناڵی مەدینەی منەوەرە",
+      "name": "مەدینەی منەوەرە (قناة السنة النبوية)",
       "subtitle": "پەخشی ڕاستەوخۆ لە مزگەوتی پێغەمبەر ﷺ",
       "streamUrl": "https://win.holol.com/live/sunnah/playlist.m3u8",
       "logo": "/images/channels/madinah.jpg"
+    },
+    {
+      "id": "sunnat_tv",
+      "enabled": true,
+      "type": "video",
+      "format": "HLS",
+      "category": "tv",
+      "categoryLabel": "تەلەفزیۆن",
+      "name": "کەناڵی سوننەت (Sunnat TV)",
+      "subtitle": "پەخشی ڕاستەوخۆی کەناڵی سوننەت",
+      "streamUrl": "https://sunnattv.radiosunnat.net/live/rsunnat/index.m3u8",
+      "logo": "/images/channels/radio_sunnat.png"
+    },
+    {
+      "id": "dangy_quran_tv",
+      "enabled": true,
+      "type": "video",
+      "format": "HLS",
+      "category": "tv",
+      "categoryLabel": "تەلەفزیۆن",
+      "name": "کەناڵی دەنگی قورئان",
+      "subtitle": "پەخشی ڕاستەوخۆی تەلەفزیۆنی دەنگی قورئان",
+      "streamUrl": "https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8",
+      "logo": "/images/channels/radio_dangy_quran.png"
+    },
+    {
+      "id": "sada_tv",
+      "enabled": true,
+      "type": "video",
+      "format": "HLS",
+      "category": "tv",
+      "categoryLabel": "تەلەفزیۆن",
+      "name": "کەناڵی سەدا (Sada TV)",
+      "subtitle": "پەخشی ڕاستەوخۆی کەناڵی سەدا",
+      "streamUrl": "http://sada-hd.ddns.net:40/live/sadatv/index.m3u8",
+      "logo": "/images/channels/sada_tv.png"
     },
     {
       "id": "amozgary_tv",
@@ -32,7 +68,7 @@
       "format": "HLS",
       "category": "tv",
       "categoryLabel": "تەلەفزیۆن",
-      "name": "کەناڵی ئامۆژگاری ",
+      "name": "کەناڵی ئامۆژگاری (Amozgary TV)",
       "subtitle": "کەناڵی ئاسمانیی ئامۆژگاری",
       "streamUrl": "https://app-live.org/live/3268334b/index.m3u8",
       "logo": "/images/channels/amozgary_tv.jpg"
@@ -44,8 +80,8 @@
       "format": "HLS",
       "category": "tv",
       "categoryLabel": "تەلەفزیۆن",
-      "name": "ئەکادیمیای ئامۆژگاری",
-      "subtitle": "کەناڵی ئەکادیمیای ئامۆژگاری",
+      "name": "ئەکادیمیای ئامۆژگاری (Academy Amozgary)",
+      "subtitle": "پەخشی پەروەردەیی و زانستی",
       "streamUrl": "https://app-live.org/live/a267c1b3/index.m3u8",
       "logo": "/images/channels/amozgary_academy.jpg"
     },
@@ -57,7 +93,7 @@
       "category": "radio",
       "categoryLabel": "ڕادیۆ",
       "name": "ڕادیۆی سوننەت (106.9 FM)",
-      "subtitle": "دەنگی ڕادیۆی سوننەت لە سەرانسەری کوردستان",
+      "subtitle": "دەنگی سوننەت لە سەرانسەری کوردستان",
       "streamUrl": "https://a1.asurahosting.com:9380/radio.mp3",
       "logo": "/images/channels/radio_sunnat.png"
     },
